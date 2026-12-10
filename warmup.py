@@ -40,3 +40,5 @@ print(sum_even([1, 2, 3, 4]))
 acc = BankAccount("Test", 100)
 acc.withdraw(40)
 print(acc.get_balance())
+
+#commit 3 ไม่ได้อ่านว่าต้อง commit 3 ครั้ง
