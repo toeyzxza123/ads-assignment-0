@@ -4,8 +4,7 @@ def sum_even(numbers: list) -> int:
     """
     # TODO (Commit 2): Implement this function
     return sum(num for num in numbers if isinstance(num, int) and num % 2 == 0)
-
-
+# commit 2 
 
 class BankAccount:
     """A simple bank account class."""
